@@ -1,3 +1,4 @@
+Read more here: https://kentcdodds.com/blog/introducing-the-react-testing-library
 ```
 // login.js
 import * as React from 'react'
